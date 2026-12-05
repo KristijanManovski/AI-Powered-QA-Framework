@@ -21,18 +21,18 @@ test.describe('SauceDemo Authentication Tests', () => {
     console.log('Authentication test suite completed');
   });
 
-  // TC01 - Successful Login
-  test('Successful login with valid credentials', async ({ page }) => {
+ // TC01 - Successful Login
+test('Successful login with valid credentials', async ({ page }) => {
 
-    await login(page, 'standard_user', 'secret_sauce');
+  await login(page, 'standard_user', 'secret_sauce');
 
-    await expect(page).toHaveURL(/inventory.html/);
+  await expect(page).toHaveURL(/inventory.html/);
 
-    await expect(
-      page.getByRole('heading', { name: 'Products' })
-    ).toBeVisible();
+  await expect(
+    page.locator('.title')
+  ).toHaveText('Products');
 
-  });
+});
 
   // TC02 - Invalid Password
   test('Login with invalid password', async ({ page }) => {
@@ -74,4 +74,5 @@ test.describe('SauceDemo Authentication Tests', () => {
   });
 
 });
+
 
