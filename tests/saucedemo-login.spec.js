@@ -1,46 +1,77 @@
+
 const { test, expect } = require('@playwright/test');
+const { login } = require('./helpers/login');
 
-test('Successful login with valid credentials', async ({ page }) => {
+test.describe('SauceDemo Authentication Tests', () => {
 
-  await page.goto('https://www.saucedemo.com/');
+  test.beforeAll(async () => {
+    console.log('Starting authentication test suite');
+  });
 
-  await page.getByPlaceholder('Username').fill('standard_user');
+  test.beforeEach(async ({ page }) => {
+    await page.goto('/');
+  });
 
-  await page.getByPlaceholder('Password').fill('secret_sauce');
+  test.afterEach(async ({}, testInfo) => {
+    console.log(`Finished: ${testInfo.title}`);
+    console.log(`Status: ${testInfo.status}`);
+  });
 
-  await page.getByRole('button', { name: 'Login' }).click();
+  test.afterAll(async () => {
+    console.log('Authentication test suite completed');
+  });
 
-  await expect(page).toHaveURL(/inventory.html/);
+  // TC01 - Successful Login
+  test('Successful login with valid credentials', async ({ page }) => {
 
-  await expect(page.getByText('Products')).toBeVisible();
+    await login(page, 'standard_user', 'secret_sauce');
 
-});
+    await expect(page).toHaveURL(/inventory.html/);
 
-test('Login with invalid password', async ({ page }) => {
+    await expect(
+      page.getByRole('heading', { name: 'Products' })
+    ).toBeVisible();
 
-  await page.goto('https://www.saucedemo.com/');
+  });
 
-  await page.getByPlaceholder('Username').fill('standard_user');
+  // TC02 - Invalid Password
+  test('Login with invalid password', async ({ page }) => {
 
-  await page.getByPlaceholder('Password').fill('wrong_password');
+    await login(page, 'standard_user', 'wrong_password');
 
-  await page.getByRole('button', { name: 'Login' }).click();
+    await expect(
+      page.getByTestId('error')
+    ).toContainText(
+      'Username and password do not match any user in this service'
+    );
 
-  await expect(page.getByText(
-    'Epic sadface: Username and password do not match any user in this service'
-  )).toBeVisible();
+    await expect(page).not.toHaveURL(/inventory.html/);
 
-});
+  });
 
-test('Login with empty credentials', async ({ page }) => {
+  // TC03 - Empty Credentials
+  test('Login with empty credentials', async ({ page }) => {
 
-  await page.goto('https://www.saucedemo.com/');
+    await page.getByRole('button', { name: 'Login' }).click();
 
-  await page.getByRole('button', { name: 'Login' }).click();
+    await expect(
+      page.getByTestId('error')
+    ).toContainText('Username is required');
 
-  await expect(page.getByText(
-    'Epic sadface: Username is required'
-  )).toBeVisible();
+  });
+
+  // TC04 - Locked Out User
+  test('Login with locked out user', async ({ page }) => {
+
+    await login(page, 'locked_out_user', 'secret_sauce');
+
+    await expect(
+      page.getByTestId('error')
+    ).toContainText('Sorry, this user has been locked out');
+
+    await expect(page).not.toHaveURL(/inventory.html/);
+
+  });
 
 });
 
