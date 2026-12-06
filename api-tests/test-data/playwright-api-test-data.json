@@ -1,0 +1,30 @@
+
+{
+  "baseUrl": "https://jsonplaceholder.typicode.com",
+  "testData": {
+    "existingPostId": 1,
+    "nonExistingPostId": 999999,
+    "userId": 1,
+    "newPost": {
+      "title": "Day 15 Playwright API Test",
+      "body": "Creating a post using Playwright API automation",
+      "userId": 1
+    },
+    "updatedPost": {
+      "title": "Updated by Playwright",
+      "body": "Full post update using PUT",
+      "userId": 1
+    },
+    "patchedPost": {
+      "title": "Patched by Playwright"
+    }
+  },
+  "expectedStatusCodes": {
+    "GET": 200,
+    "POST": 201,
+    "PUT": 200,
+    "PATCH": 200,
+    "DELETE": 200,
+    "NOT_FOUND": 404
+  }
+}
