@@ -40,7 +40,7 @@ jobs:
 
       - name: Upload Playwright Reports
         if: ${{ !cancelled() }}
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: day-17-api-test-results
           path: |
