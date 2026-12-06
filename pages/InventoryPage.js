@@ -1,15 +1,16 @@
+
 class InventoryPage {
   constructor(page) {
     this.page = page;
 
-    // Products is a div, not a semantic heading
     this.pageHeading = page.locator('.title');
-
     this.inventoryItems = page.getByTestId('inventory-item');
-
     this.productNames = page.getByTestId('inventory-item-name');
-
     this.sortDropdown = page.getByTestId('product-sort-container');
+
+    this.productDetailsName = page.locator('.inventory_details_name');
+    this.cartButton = page.locator('.shopping_cart_link');
+    this.cartBadge = page.locator('.shopping_cart_badge');
   }
 
   async isLoaded() {
@@ -30,8 +31,8 @@ class InventoryPage {
 
   async openFirstProduct() {
     await this.productNames.first().click();
+    await this.page.waitForURL(/inventory-item.html/);
   }
 }
 
 module.exports = { InventoryPage };
-
