@@ -1,0 +1,48 @@
+
+{
+  "baseUrl": "https://jsonplaceholder.typicode.com",
+
+  "collectionVariables": {
+    "postId": 1,
+    "dynamicTitle": "Day 14 Postman Test",
+    "userId": 1
+  },
+
+  "existingResources": {
+    "postEndpoint": "/posts/1",
+    "commentsEndpoint": "/posts/1/comments"
+  },
+
+  "testScenarios": {
+    "TC01_GET_Post": {
+      "endpoint": "/posts/1",
+      "expectedStatus": 200,
+      "expectedId": 1
+    },
+    "TC02_GET_Comments": {
+      "endpoint": "/posts/1/comments",
+      "expectedStatus": 200,
+      "expectedPostId": 1
+    },
+    "TC03_POST_Dynamic_Post": {
+      "endpoint": "/posts",
+      "expectedStatus": 201,
+      "expectedUserId": 1
+    },
+    "TC04_Negative_Test": {
+      "endpoint": "/posts/999999",
+      "expectedStatus": 404
+    },
+    "TC05_Filter_Posts": {
+      "endpoint": "/posts?userId=1",
+      "expectedStatus": 200,
+      "expectedUserId": 1
+    }
+  },
+
+  "expectedStatusCodes": {
+    "GET": 200,
+    "POST": 201,
+    "NOT_FOUND": 404
+  }
+}
