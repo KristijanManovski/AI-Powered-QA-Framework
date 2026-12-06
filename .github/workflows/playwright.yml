@@ -1,3 +1,4 @@
+
 name: Playwright CI
 
 on:
@@ -14,7 +15,7 @@ permissions:
 
 jobs:
   playwright-tests:
-    name: Run Playwright Tests
+    name: Run Playwright API Tests
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -31,19 +32,20 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Install Playwright browsers
-        run: npx playwright install --with-deps
+      - name: Install Playwright
+        run: npx playwright install --with-deps chromium
 
-      - name: Run all Playwright tests
-        run: npx playwright test
+      - name: Run API and Authentication Tests
+        run: npx playwright test tests/api-tests.spec.js tests/auth-tests.spec.js
 
-      - name: Upload Playwright reports
+      - name: Upload Playwright Reports
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v5
         with:
-          name: playwright-test-results
+          name: day-17-api-test-results
           path: |
             playwright-report/
             test-results/
           retention-days: 30
           if-no-files-found: ignore
+
