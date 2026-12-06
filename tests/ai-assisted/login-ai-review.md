@@ -1,5 +1,5 @@
 
-# Day 6 - AI-Assisted Login Test Review
+# Part 6 - AI-Assisted Login Test Review
 
 ## Objective
 
