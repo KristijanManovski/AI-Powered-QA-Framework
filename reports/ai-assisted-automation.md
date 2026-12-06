@@ -1,5 +1,5 @@
 
-# Day 6 - AI-Assisted Test Automation
+# Part 6 - AI-Assisted Test Automation
 
 ## Objective
 
