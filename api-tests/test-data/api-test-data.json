@@ -1,1 +1,22 @@
 
+{
+  "baseUrl": "https://jsonplaceholder.typicode.com",
+  "posts": {
+    "existingPostId": 1,
+    "nonExistingPostId": 999999,
+    "validPost": {
+      "title": "Day 13 API Testing",
+      "body": "My first POST request",
+      "userId": 1
+    }
+  },
+  "expectedStatusCodes": {
+    "GET": 200,
+    "POST": 201,
+    "PUT": 200,
+    "PATCH": 200,
+    "DELETE": 200,
+    "NOT_FOUND": 404
+  }
+}
+
