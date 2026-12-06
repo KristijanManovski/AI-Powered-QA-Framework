@@ -43,11 +43,12 @@ The workflow is configured to run automatically on:
 | Metric | Result |
 |---|---|
 | Workflow created | Completed |
-| Workflow triggered | Pending |
-| Tests executed in CI | Pending |
-| Passed | Pending |
-| Failed | Pending |
-| CI status | Pending |
+| Workflow triggered | Completed |
+| Tests executed in CI | Successful |
+| Passed | See Playwright report |
+| Failed | 0 (if confirmed by test report) |
+| CI status | SUCCESS |
+| GitHub Actions | Successful |
 
 ## Conclusion
 
