@@ -1,3 +1,4 @@
+
 class LoginPage {
   constructor(page) {
     this.page = page;
@@ -24,4 +25,3 @@ class LoginPage {
 }
 
 module.exports = { LoginPage };
-
