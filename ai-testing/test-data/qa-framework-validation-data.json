@@ -1,0 +1,58 @@
+{
+  "artifacts": [
+    {
+      "id": "P31-DOC",
+      "part": "Part 31",
+      "type": "Documentation",
+      "path": "ai-testing/documentation/ai-assisted-bug-analysis.md"
+    },
+    {
+      "id": "P31-DATA",
+      "part": "Part 31",
+      "type": "Test Data",
+      "path": "ai-testing/test-data/bug-analysis-test-data.json"
+    },
+    {
+      "id": "P31-TEST",
+      "part": "Part 31",
+      "type": "Test Script",
+      "path": "tests/ai-assisted-bug-analysis.spec.js"
+    },
+    {
+      "id": "P32-DOC",
+      "part": "Part 32",
+      "type": "Documentation",
+      "path": "ai-testing/documentation/ai-assisted-test-documentation.md"
+    },
+    {
+      "id": "P32-DATA",
+      "part": "Part 32",
+      "type": "Test Data",
+      "path": "ai-testing/test-data/ai-test-documentation-data.json"
+    },
+    {
+      "id": "P32-TEST",
+      "part": "Part 32",
+      "type": "Test Script",
+      "path": "tests/ai-assisted-test-documentation.spec.js"
+    },
+    {
+      "id": "P33-DOC",
+      "part": "Part 33",
+      "type": "Documentation",
+      "path": "ai-testing/documentation/ai-testing-framework-integration.md"
+    },
+    {
+      "id": "P33-DATA",
+      "part": "Part 33",
+      "type": "Test Data",
+      "path": "ai-testing/test-data/ai-framework-integration-data.json"
+    },
+    {
+      "id": "P33-TEST",
+      "part": "Part 33",
+      "type": "Test Script",
+      "path": "tests/ai-framework-integration.spec.js"
+    }
+  ]
+}
