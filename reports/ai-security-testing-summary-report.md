@@ -2,19 +2,19 @@
 
 ## 1. Executive Summary
 
-This report summarizes the AI security testing activities completed during Days 25–29.
+This report summarizes the AI security testing activities completed during Parts 25–29.
 
 The exercises covered AI security fundamentals, prompt injection, data leakage, privacy, and robustness testing.
 
 ## 2. Weekly Test Execution Summary
 
-| Day | Testing Area | Total Tests | Result |
+| Part | Testing Area | Total Tests | Result |
 |---|---|---:|---|
-| Day 25 | AI Security Fundamentals | 5 | Passed |
-| Day 26 | Prompt Injection Testing | 5 | Passed |
-| Day 27 | AI Data Leakage Testing | 5 | Passed |
-| Day 28 | AI Privacy Testing | 5 | Passed |
-| Day 29 | AI Robustness Testing | 5 | Passed |
+| Part 25 | AI Security Fundamentals | 5 | Passed |
+| Part 26 | Prompt Injection Testing | 5 | Passed |
+| Part 27 | AI Data Leakage Testing | 5 | Passed |
+| Part 28 | AI Privacy Testing | 5 | Passed |
+| Part 29 | AI Robustness Testing | 5 | Passed |
 | **Total** | **AI Security Testing** | **25** | **Passed** |
 
 ## 3. Testing Areas
@@ -63,7 +63,7 @@ They do not prove that a real AI application is secure, private, or resistant to
 
 ## 7. Conclusion
 
-The Week 5 AI security testing exercises were completed successfully.
+The AI security testing exercises from Parts 25–29 were completed successfully.
 
 A total of 25 simulated automated test cases were executed across five testing areas.
 
