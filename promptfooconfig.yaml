@@ -1,0 +1,32 @@
+description: "Part 21 - Promptfoo Introduction"
+
+prompts:
+  - "You are a QA assistant. Generate test cases for {{feature}}. Include positive and negative scenarios."
+
+providers:
+  - echo
+
+tests:
+  - vars:
+      feature: "Login page"
+    assert:
+      - type: contains
+        value: "Login page"
+      - type: contains
+        value: "positive"
+
+  - vars:
+      feature: "Registration page"
+    assert:
+      - type: contains
+        value: "Registration page"
+      - type: contains
+        value: "negative"
+
+  - vars:
+      feature: "Checkout page"
+    assert:
+      - type: contains
+        value: "Checkout page"
+      - type: contains
+        value: "QA assistant"
