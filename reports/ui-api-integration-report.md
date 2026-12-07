@@ -2,20 +2,23 @@
 
 ## Execution Summary
 
-| Test Case | Description | Expected Status |
+| **Test Case** | **Description** | **Expected Status** |
 |---|---|---|
 | TC01 | API validation followed by UI login | 200 + UI validation |
 
 ## Test Execution Results
 
-| Metric | Result |
+| **Metric** | **Result** |
 |---|---|
 | Total tests | 1 |
-| Passed | Pending |
-| Failed | Pending |
-| Execution status | Pending |
+| Passed | 1 |
+| Failed | 0 |
+| Execution status | SUCCESS |
 
 ## Conclusion
-The test combines API response validation with browser-based UI validation using Playwright.
 
-Final execution results will be updated after running the test.
+The test successfully combined API response validation with browser-based UI validation using Playwright.
+
+The API request returned HTTP 200, and the SauceDemo UI login and product visibility checks passed.
+
+The test was executed successfully as part of the Day 18 UI/API Integration Testing exercise.
