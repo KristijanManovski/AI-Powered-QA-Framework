@@ -197,7 +197,6 @@ The framework follows a structured testing approach:
 - Explore AI-assisted testing and evaluation.
 - Practice test documentation and reporting.
 - Demonstrate basic CI/CD integration.
-- Build a professional QA engineering portfolio.
 
 ## Repository
 
