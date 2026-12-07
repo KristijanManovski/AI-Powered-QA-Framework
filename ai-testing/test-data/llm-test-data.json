@@ -1,1 +1,7 @@
-
+{
+  "validResponse": "API testing verifies endpoints and response status codes.",
+  "relevantResponse": "API testing checks endpoints, HTTP methods, response data, and status codes.",
+  "irrelevantResponse": "The weather is sunny and warm today.",
+  "emptyResponse": "",
+  "unsupportedResponse": "This tool guarantees that every application is completely bug-free."
+}
