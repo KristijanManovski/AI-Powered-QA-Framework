@@ -1,0 +1,47 @@
+
+{
+  "features": [
+    {
+      "id": "TC01",
+      "feature": "Login",
+      "description": "Users can log in using valid credentials.",
+      "expectedTitle": "Verify successful login",
+      "expectedResult": "User should access the dashboard."
+    },
+    {
+      "id": "TC02",
+      "feature": "Registration",
+      "description": "New users can create an account.",
+      "expectedTitle": "Verify user registration",
+      "expectedResult": "A new account should be created."
+    },
+    {
+      "id": "TC03",
+      "feature": "Checkout",
+      "description": "Users can complete an order.",
+      "expectedTitle": "Verify successful checkout",
+      "expectedResult": "The order should be submitted successfully."
+    },
+    {
+      "id": "TC04",
+      "feature": "Login negative testing",
+      "description": "Users cannot log in with invalid credentials.",
+      "expectedTitle": "Verify login with invalid credentials",
+      "expectedResult": "An appropriate error message should appear."
+    },
+    {
+      "id": "TC05",
+      "feature": "Password validation",
+      "description": "The system validates password requirements.",
+      "expectedTitle": "Verify password requirements",
+      "expectedResult": "Invalid passwords should be rejected."
+    },
+    {
+      "id": "TC06",
+      "feature": "Missing description",
+      "description": "",
+      "expectedTitle": "Insufficient information",
+      "expectedResult": "Additional feature details are required."
+    }
+  ]
+}
