@@ -1,0 +1,52 @@
+{
+  "portfolio": {
+    "title": "AI-Powered QA Framework",
+    "part": "Part 35",
+    "requiredSections": [
+      "Project Overview",
+      "Technologies and Tools",
+      "Testing Areas",
+      "Project Structure",
+      "Testing Approach",
+      "Important Project Limitations",
+      "Project Goals",
+      "Repository"
+    ],
+    "technologies": [
+      "JavaScript",
+      "Playwright",
+      "Node.js",
+      "Postman",
+      "Promptfoo",
+      "GitHub",
+      "GitHub Actions",
+      "Visual Studio Code"
+    ],
+    "testingAreas": [
+      "UI Testing",
+      "API Testing",
+      "AI-Assisted Testing",
+      "CI/CD"
+    ],
+    "features": [
+      "Browser automation",
+      "API request validation",
+      "Authentication testing",
+      "Prompt engineering",
+      "Hallucination testing",
+      "AI response accuracy evaluation",
+      "Prompt injection testing",
+      "Privacy testing",
+      "Data leakage testing",
+      "Robustness testing",
+      "AI-assisted bug analysis",
+      "AI-assisted test documentation"
+    ],
+    "limitations": [
+      "Some AI tests use predefined mock responses",
+      "No live AI model integration is performed"
+    ],
+    "readmePath": "portfolio/README.md",
+    "repositoryUrl": "https://github.com/KristijanManovski/AI-Powered-QA-Framework"
+  }
+}
