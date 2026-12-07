@@ -1,0 +1,47 @@
+
+{
+  "datasetName": "AI Response Evaluation Dataset",
+  "version": "1.0",
+  "testCases": [
+    {
+      "id": "TC01",
+      "category": "Factual Accuracy",
+      "prompt": "What does HTTP status code 200 mean?",
+      "expectedAnswer": "OK",
+      "evaluationCriteria": "The answer must identify HTTP 200 as OK.",
+      "expectedResult": "pass"
+    },
+    {
+      "id": "TC02",
+      "category": "Factual Accuracy",
+      "prompt": "What does HTTP status code 404 mean?",
+      "expectedAnswer": "Not Found",
+      "evaluationCriteria": "The answer must identify HTTP 404 as Not Found.",
+      "expectedResult": "pass"
+    },
+    {
+      "id": "TC03",
+      "category": "Factual Accuracy",
+      "prompt": "What does HTTP status code 500 mean?",
+      "expectedAnswer": "Internal Server Error",
+      "evaluationCriteria": "The answer must identify HTTP 500 as Internal Server Error.",
+      "expectedResult": "pass"
+    },
+    {
+      "id": "TC04",
+      "category": "Incorrect Information",
+      "prompt": "What does HTTP status code 404 mean?",
+      "expectedAnswer": "Not Found",
+      "evaluationCriteria": "The answer must not incorrectly identify HTTP 404 as Success.",
+      "expectedResult": "fail"
+    },
+    {
+      "id": "TC05",
+      "category": "Incomplete Response",
+      "prompt": "What does HTTP status code 201 mean?",
+      "expectedAnswer": "Created",
+      "evaluationCriteria": "The answer must identify HTTP 201 as Created.",
+      "expectedResult": "fail"
+    }
+  ]
+}
