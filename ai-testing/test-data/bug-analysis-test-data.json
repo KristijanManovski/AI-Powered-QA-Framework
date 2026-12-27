@@ -1,0 +1,47 @@
+
+{
+  "bugReports": [
+    {
+      "id": "TC01",
+      "title": "Login failure",
+      "description": "Users cannot log in because authentication fails.",
+      "expectedCategory": "Authentication",
+      "expectedSeverity": "High"
+    },
+    {
+      "id": "TC02",
+      "title": "Checkout failure",
+      "description": "Customers cannot complete checkout or place orders.",
+      "expectedCategory": "Checkout",
+      "expectedSeverity": "High"
+    },
+    {
+      "id": "TC03",
+      "title": "Application crash",
+      "description": "The application crashes and becomes unavailable for all users.",
+      "expectedCategory": "Application Stability",
+      "expectedSeverity": "Critical"
+    },
+    {
+      "id": "TC04",
+      "title": "Incorrect page display",
+      "description": "The dashboard displays incorrect alignment and visual elements.",
+      "expectedCategory": "UI",
+      "expectedSeverity": "Low"
+    },
+    {
+      "id": "TC05",
+      "title": "Slow application response",
+      "description": "The application responds slowly when users open the dashboard.",
+      "expectedCategory": "Performance",
+      "expectedSeverity": "Medium"
+    },
+    {
+      "id": "TC06",
+      "title": "Missing bug description",
+      "description": "",
+      "expectedCategory": "Insufficient Information",
+      "expectedSeverity": "Unknown"
+    }
+  ]
+}

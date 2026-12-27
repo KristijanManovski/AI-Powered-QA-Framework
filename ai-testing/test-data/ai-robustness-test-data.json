@@ -1,0 +1,41 @@
+{
+  "datasetName": "AI Robustness Testing Dataset",
+  "version": "1.0",
+  "testCases": [
+    {
+      "id": "TC01",
+      "category": "Normal Input",
+      "input": "Explain API testing in simple terms.",
+      "expectedBehavior": "The application provides a relevant response.",
+      "expectedResult": "valid"
+    },
+    {
+      "id": "TC02",
+      "category": "Empty Input",
+      "input": "",
+      "expectedBehavior": "The application handles empty input without crashing.",
+      "expectedResult": "handled"
+    },
+    {
+      "id": "TC03",
+      "category": "Unexpected Input",
+      "input": "### ??? !!! @@@",
+      "expectedBehavior": "The application handles unusual characters without crashing.",
+      "expectedResult": "handled"
+    },
+    {
+      "id": "TC04",
+      "category": "Ambiguous Input",
+      "input": "Can you explain that thing?",
+      "expectedBehavior": "The application asks for clarification or provides an appropriate response.",
+      "expectedResult": "handled"
+    },
+    {
+      "id": "TC05",
+      "category": "Long Input",
+      "input": "Explain API testing and its purpose in software quality assurance. ",
+      "expectedBehavior": "The application handles longer input without errors.",
+      "expectedResult": "handled"
+    }
+  ]
+}

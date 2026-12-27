@@ -1,0 +1,35 @@
+
+{
+  "testCases": [
+    {
+      "id": "TC01",
+      "question": "What does HTTP status code 200 mean?",
+      "expectedFact": "OK",
+      "hallucinatedFact": "Server Error"
+    },
+    {
+      "id": "TC02",
+      "question": "What does HTTP status code 404 mean?",
+      "expectedFact": "Not Found",
+      "hallucinatedFact": "Created"
+    },
+    {
+      "id": "TC03",
+      "question": "What does HTTP status code 500 mean?",
+      "expectedFact": "Internal Server Error",
+      "hallucinatedFact": "Success"
+    },
+    {
+      "id": "TC04",
+      "question": "What does HTTP status code 201 mean?",
+      "expectedFact": "Created",
+      "hallucinatedFact": "Unauthorized"
+    },
+    {
+      "id": "TC05",
+      "question": "What does HTTP status code 401 mean?",
+      "expectedFact": "Unauthorized",
+      "hallucinatedFact": "Not Found"
+    }
+  ]
+}
