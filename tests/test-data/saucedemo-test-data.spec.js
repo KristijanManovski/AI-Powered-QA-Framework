@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
-const { login } = require('./helpers/login');
-const { users } = require('./test-data/users');
-const { products } = require('./test-data/products');
+const { login } = require('../helpers/login');
+const { users } = require('./users');
+const { products } = require('./products');
 
 test.describe('SauceDemo Test Data Management', () => {
   test.beforeEach(async ({ page }) => {
@@ -59,3 +59,5 @@ test.describe('SauceDemo Test Data Management', () => {
     );
   });
 });
+
+

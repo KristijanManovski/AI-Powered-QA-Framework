@@ -1,12 +1,11 @@
-
-name: Playwright CI
+name: Playwright Tests
 
 on:
   push:
-    branches: [main]
+    branches: [main, master]
 
   pull_request:
-    branches: [main]
+    branches: [main, master]
 
   workflow_dispatch:
 
@@ -14,38 +13,36 @@ permissions:
   contents: read
 
 jobs:
-  playwright-tests:
-    name: Run Playwright API Tests
+  test:
+    name: Run Full Playwright Test Suite
+    timeout-minutes: 60
     runs-on: ubuntu-latest
-    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v4
 
       - name: Setup Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v4
         with:
-          node-version: lts/*
+          node-version: 24
           cache: npm
 
       - name: Install dependencies
         run: npm ci
 
-      - name: Install Playwright
-        run: npx playwright install --with-deps chromium
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps
 
-      - name: Run API and Authentication Tests
-        run: npx playwright test tests/api-tests.spec.js tests/auth-tests.spec.js
+      - name: Run all Playwright tests
+        run: npx playwright test
 
-      - name: Upload Playwright Reports
+      - name: Upload Playwright reports and test results
+        uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
-        uses: actions/upload-artifact@v6
         with:
-          name: day-17-api-test-results
+          name: playwright-test-results
           path: |
             playwright-report/
             test-results/
           retention-days: 30
-          if-no-files-found: ignore
-

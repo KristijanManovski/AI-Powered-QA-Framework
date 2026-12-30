@@ -4,43 +4,43 @@
     {
       "id": "MOD01",
       "name": "LLM Testing",
-      "file": "tests/llm-tests.spec.js",
+      "file": "tests/ai/llm-tests.spec.js",
       "category": "AI Quality"
     },
     {
       "id": "MOD02",
       "name": "Prompt Engineering",
-      "file": "tests/prompt-engineering.spec.js",
+      "file": "tests/ai/prompt-engineering.spec.js",
       "category": "Prompt Testing"
     },
     {
       "id": "MOD03",
       "name": "Hallucination Testing",
-      "file": "tests/hallucination-tests.spec.js",
+      "file": "tests/ai/hallucination-tests.spec.js",
       "category": "AI Quality"
     },
     {
       "id": "MOD04",
       "name": "Accuracy Testing",
-      "file": "tests/ai-accuracy-tests.spec.js",
+      "file": "tests/ai/ai-accuracy-tests.spec.js",
       "category": "AI Evaluation"
     },
     {
       "id": "MOD05",
       "name": "AI Security",
-      "file": "tests/ai-security-testing.spec.js",
+      "file": "tests/ai/ai-security-testing.spec.js",
       "category": "Security"
     },
     {
       "id": "MOD06",
       "name": "Bug Analysis",
-      "file": "tests/ai-assisted-bug-analysis.spec.js",
+      "file": "tests/ai/ai-assisted-bug-analysis.spec.js",
       "category": "QA Assistance"
     },
     {
       "id": "MOD07",
       "name": "Test Documentation",
-      "file": "tests/ai-assisted-test-documentation.spec.js",
+      "file": "tests/ai/ai-assisted-test-documentation.spec.js",
       "category": "QA Documentation"
     }
   ]

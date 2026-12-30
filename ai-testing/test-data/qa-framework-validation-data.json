@@ -16,7 +16,7 @@
       "id": "P31-TEST",
       "part": "Part 31",
       "type": "Test Script",
-      "path": "tests/ai-assisted-bug-analysis.spec.js"
+      "path": "tests/ai/ai-assisted-bug-analysis.spec.js"
     },
     {
       "id": "P32-DOC",
@@ -34,7 +34,7 @@
       "id": "P32-TEST",
       "part": "Part 32",
       "type": "Test Script",
-      "path": "tests/ai-assisted-test-documentation.spec.js"
+      "path": "tests/ai/ai-assisted-test-documentation.spec.js"
     },
     {
       "id": "P33-DOC",
@@ -52,7 +52,7 @@
       "id": "P33-TEST",
       "part": "Part 33",
       "type": "Test Script",
-      "path": "tests/ai-framework-integration.spec.js"
+      "path": "tests/ai/ai-framework-integration.spec.js"
     }
   ]
 }

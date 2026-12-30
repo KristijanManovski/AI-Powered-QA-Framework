@@ -1,3 +1,4 @@
+
 # Part 34 - QA Framework Validation
 
 ## Overview
@@ -44,4 +45,5 @@ Reports are maintained separately in the GitHub repository and are intentionally
 Run the following command:
 
 ```powershell
-npx playwright test tests/qa-framework-validation.spec.js
+npx playwright test tests/ai/qa-framework-validation.spec.js --project=chromium
+```

@@ -1,3 +1,4 @@
+
 {
   "portfolio": {
     "title": "AI-Powered QA Framework",
@@ -8,8 +9,8 @@
       "Testing Areas",
       "Project Structure",
       "Testing Approach",
-      "Important Project Limitations",
-      "Project Goals",
+      "Project Limitations",
+      "Project Highlights",
       "Repository"
     ],
     "technologies": [
@@ -43,8 +44,8 @@
       "AI-assisted test documentation"
     ],
     "limitations": [
-      "Some AI tests use predefined mock responses",
-      "No live AI model integration is performed"
+      "Some AI tests use predefined mock responses and deterministic JavaScript logic.",
+      "These exercises do not perform live AI model integration."
     ],
     "readmePath": "portfolio/README.md",
     "repositoryUrl": "https://github.com/KristijanManovski/AI-Powered-QA-Framework"

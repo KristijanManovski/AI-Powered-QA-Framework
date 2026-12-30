@@ -10,7 +10,7 @@ test.describe('Day 9 - Authentication and Session Tests', () => {
     await expect(page).toHaveURL(/inventory.html/);
 
     await expect(
-      page.getByRole('heading', { name: 'Products' })
+      page.getByTestId('title')
     ).toBeVisible();
   });
 
@@ -72,7 +72,7 @@ test.describe('Day 9 - Authentication and Session Tests', () => {
     await expect(page).toHaveURL(/inventory.html/);
 
     await expect(
-      page.getByRole('heading', { name: 'Products' })
+      page.getByTestId('title')
     ).toBeVisible();
   });
 

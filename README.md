@@ -2,202 +2,173 @@
 
 ## Project Overview
 
-The AI-Powered QA Testing & Evaluation Framework is a practical Quality Assurance engineering portfolio project demonstrating traditional software testing, test automation, API testing, and AI-assisted testing techniques.
+This is a practical Quality Assurance engineering portfolio project demonstrating traditional software testing, JavaScript-based Playwright automation, REST API testing, AI-assisted testing, and LLM evaluation.
 
-The project combines manual testing documentation, automated testing with Playwright, REST API testing, and AI testing exercises to demonstrate a structured approach to software quality assurance.
+The framework combines manual QA practices, reusable automation components, structured test data, test documentation, and automated test execution.
 
-It uses multiple testing environments and public demo services, each serving a specific testing purpose.
+It includes exercises using public demo applications and APIs, alongside fictional application scenarios for manual testing and AI evaluation.
 
 ## Project Objectives
 
-- Perform structured manual testing and test case development.
-- Create and review test scenarios using AI assistance.
-- Develop automated end-to-end tests using Playwright.
-- Perform REST API testing using Postman and Playwright.
-- Validate authentication-related API responses.
-- Evaluate AI-generated responses using LLM testing techniques.
-- Identify hallucinations and inaccurate AI responses.
-- Explore prompt injection and AI security testing.
-- Perform AI-assisted bug analysis and test documentation.
+- Organize and execute structured manual test scenarios.
+- Develop reusable UI automation using Playwright and JavaScript.
+- Perform REST API testing and response validation.
+- Apply Page Object Model (POM) principles.
+- Evaluate AI responses using predefined evaluation datasets and testing logic.
+- Assess hallucinations, groundedness, accuracy, and response quality.
+- Practice prompt injection and AI security testing concepts.
+- Analyze defects and prepare QA documentation.
 - Integrate automated tests into GitHub Actions CI/CD.
-- Build a structured and professional QA portfolio.
 
-## Applications Under Test
+## Applications and Services Under Test
 
-This project uses two separate application environments for different testing activities.
+The framework uses different targets for different testing activities:
 
-### 1. ShopSmart – Manual Testing
+| Target | Purpose |
+|---|---|
+| SauceDemo | UI and browser automation |
+| JSONPlaceholder | REST API testing |
+| httpbin | HTTP request and response testing |
+| ShopSmart | Fictional scenario for QA documentation and manual testing exercises |
 
-ShopSmart is a fictional SaaS e-commerce platform created for educational and portfolio purposes.
-
-It serves as the application concept for manual QA documentation, test case development, and testing scenario design.
-
-**Planned application functionality:**
-- User registration and authentication.
-- Product catalog and search.
-- Shopping cart management.
-- Checkout and order placement.
-- Order management.
-- Customer support functionality.
-
-**Testing activities:**
-- Manual test case development.
-- Functional test scenarios.
-- Positive and negative testing.
-- Boundary value analysis.
-- Exploratory testing documentation.
-- Bug reporting and defect documentation.
-- Requirements-based test design.
-
-**Important:** ShopSmart is a fictional application. Its test cases and documentation demonstrate manual testing techniques; they do not represent execution against a live ShopSmart website.
-
-### 2. SauceDemo – Playwright Automation
-
-[SauceDemo](https://www.saucedemo.com/) is a publicly available demo e-commerce application used for automated UI testing.
-
-It serves as the primary application for Playwright browser automation exercises.
-
-**Testing activities:**
-- Login and authentication scenarios.
-- Product and inventory validation.
-- Shopping cart functionality.
-- Checkout workflows.
-- Positive and negative UI scenarios.
-- Form and page interaction validation.
-- Cross-browser testing.
-- Automated regression testing.
-
-Playwright tests are executed against the actual SauceDemo demo application.
-
-## API Testing Environments
-
-### JSONPlaceholder
-
-A public REST API used for API testing exercises.
-
-Testing activities include:
-- GET requests.
-- POST requests.
-- PUT requests.
-- PATCH requests.
-- DELETE requests.
-- HTTP status code validation.
-- Request and response validation.
-- API data handling.
-
-**Note:** JSONPlaceholder simulates write operations; changes are not permanently stored.
-
-### httpbin
-
-A public HTTP testing service used for authentication-related testing.
-
-Testing activities include:
-- Basic authentication scenarios.
-- Bearer token header validation.
-- Missing and invalid authentication scenarios.
-- HTTP response status validation.
+ShopSmart is an educational fictional e-commerce scenario, not a deployed application.
 
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
 | JavaScript | Programming language |
-| Node.js | JavaScript runtime |
+| Node.js | Runtime environment |
 | Playwright | UI and API automation |
-| Postman | Manual API testing |
-| Promptfoo | LLM evaluation exercises |
-| GitHub | Version control and project hosting |
-| GitHub Actions | CI/CD automation |
+| Postman | API testing resources |
+| Promptfoo | LLM evaluation tooling |
+| JSON | Test data and configuration |
+| Git and GitHub | Version control and repository hosting |
+| GitHub Actions | CI/CD |
 | Visual Studio Code | Development environment |
-| ChatGPT | AI-assisted QA activities |
+| ChatGPT / Claude | AI-assisted QA activities |
 
 ## Testing Scope
 
-### Traditional Software Testing
+### UI Testing
 
-- Functional testing.
-- Regression testing.
-- Negative testing.
-- Boundary value analysis.
-- Exploratory testing.
-- Manual test case development.
-- UI testing.
-- API testing.
-- Authentication testing.
-- Cross-browser testing.
+- Functional testing
+- Login and authentication validation
+- Positive and negative scenarios
+- Inventory and product interactions
+- Data-driven testing
+- Page Object Model
+- Cross-browser testing
 
-### Test Automation
+### API Testing
 
-- Playwright automation.
-- Page interaction validation.
-- Automated assertions.
-- Data-driven testing.
-- Test organization and reusable scripts.
-- Automated test execution.
-- GitHub Actions integration.
+- GET, POST, PUT, PATCH, and DELETE
+- HTTP status code validation
+- Request and response validation
+- API authentication scenarios
+- Positive and negative testing
+- Reusable API client components
 
-### AI Quality Assurance
+### AI-Assisted Testing and Evaluation
 
-- LLM testing fundamentals.
-- Prompt engineering.
-- Response accuracy evaluation.
-- Hallucination detection.
-- Groundedness evaluation.
-- Prompt injection testing.
-- Data leakage testing.
-- Privacy testing.
-- Robustness testing.
-- AI-assisted bug analysis.
-- AI-assisted test documentation.
+- LLM testing fundamentals
+- Response accuracy and relevance
+- Hallucination detection
+- Groundedness evaluation
+- Prompt injection testing
+- Data disclosure and privacy testing concepts
+- Robustness testing
+- AI-assisted bug analysis
+- AI-assisted test documentation
 
-**AI testing limitation:** Several AI testing exercises use predefined datasets, mock responses, and deterministic JavaScript logic. They demonstrate AI testing techniques but do not represent integration with or testing against a live AI model.
+Some AI evaluation exercises use predefined mock responses and deterministic JavaScript logic. They should not be interpreted as evidence of live AI model integration.
 
-## Project Deliverables
+## Project Structure
 
-- Manual QA test cases and documentation for ShopSmart.
-- Playwright automated test suites for SauceDemo.
-- REST API testing collections and automation.
-- Authentication testing scenarios.
-- AI evaluation datasets.
-- AI security testing exercises.
-- AI-assisted bug analysis documentation.
-- AI-assisted test documentation.
-- Automated CI/CD workflow.
-- Test execution reports.
-- QA portfolio documentation.
+```text
+.
+├── .github/
+│   └── workflows/
+├── ai-evaluation/
+├── ai-testing/
+├── api/
+│   ├── clients/
+│   ├── documentation/
+│   ├── playwright-api/
+│   └── test-data/
+├── api-tests/
+├── bug-reports/
+├── config/
+├── docs/
+├── pages/
+├── portfolio/
+├── reports/
+├── test-cases/
+├── tests/
+│   ├── ai/
+│   ├── api/
+│   ├── cross-browser/
+│   ├── debugging/
+│   ├── examples/
+│   ├── fixtures/
+│   ├── helpers/
+│   ├── integration/
+│   ├── test-data/
+│   └── ui/
+├── playwright.config.js
+├── package.json
+└── package-lock.json
+```
 
-## Testing Approach
+## Running Tests
 
-The framework follows a structured testing approach:
+Install dependencies:
 
-1. Define testing objectives and requirements.
-2. Create test scenarios and test data.
-3. Perform manual testing documentation.
-4. Develop automated tests using Playwright.
-5. Validate API behavior and responses.
-6. Execute AI evaluation and security exercises.
-7. Review test results and failures.
-8. Document findings and limitations.
-9. Integrate supported automated tests into CI/CD.
+```bash
+npm ci
+```
 
-## Important Project Limitations
+Run the complete Playwright suite:
 
-- ShopSmart is a fictional application used for manual testing documentation.
-- SauceDemo is a separate public demo application used for Playwright automation.
-- JSONPlaceholder and httpbin are independent public testing services.
-- Some AI testing exercises use predefined mock responses and deterministic JavaScript logic.
-- No live AI model integration is performed in those simulated exercises.
-- The project demonstrates practical QA skills and learning exercises rather than a production testing environment.
+```bash
+npm test
+```
 
-## Project Goals
+Run individual test areas:
 
-- Demonstrate practical Manual QA knowledge.
-- Build Playwright automation experience.
-- Develop API testing skills.
-- Explore AI-assisted testing and evaluation.
-- Practice test documentation and reporting.
-- Demonstrate basic CI/CD integration.
+```bash
+npm run test:ui:chromium
+npm run test:api
+npm run test:ai
+npm run test:integration
+npm run test:cross-browser
+```
+
+Open the latest HTML report:
+
+```bash
+npm run report
+```
+
+## CI/CD
+
+GitHub Actions is configured to run Playwright tests on pushes and pull requests targeting the `main` and `master` branches.
+
+The workflow installs dependencies and Playwright browsers, executes the test suite, and uploads the HTML report as a workflow artifact.
+
+## Reporting and Documentation
+
+The repository includes QA documentation, test data, test cases, bug reports, and Playwright execution reporting.
+
+Test results and metrics should always reflect actual execution. Historical results must be distinguished from the latest test run.
+
+## Project Limitations
+
+- SauceDemo, JSONPlaceholder, and httpbin are public demo/testing services.
+- ShopSmart is a fictional educational scenario.
+- Some AI evaluation exercises use predefined responses rather than live model integration.
+- Test results depend on the target service and execution environment.
 
 ## Repository
 
-[AI-Powered QA Framework – GitHub](https://github.com/KristijanManovski/AI-Powered-QA-Framework)
+[AI-Powered QA Framework on GitHub](https://github.com/KristijanManovski/AI-Powered-QA-Framework)

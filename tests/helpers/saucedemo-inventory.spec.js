@@ -1,6 +1,6 @@
 
 const { test, expect } = require('@playwright/test');
-const { login } = require('./helpers/login');
+const { login } = require('./login');
 
 test.describe('SauceDemo Inventory Tests', () => {
 
@@ -63,4 +63,5 @@ test.describe('SauceDemo Inventory Tests', () => {
   });
 
 });
+
 

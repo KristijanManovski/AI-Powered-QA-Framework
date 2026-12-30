@@ -1,0 +1,40 @@
+
+{
+  "testCases": [
+    {
+      "id": "TC01",
+      "question": "What does HTTP 200 mean?",
+      "expectedAnswer": "OK",
+      "aiResponse": "HTTP 200 means OK.",
+      "expectedResult": "accurate"
+    },
+    {
+      "id": "TC02",
+      "question": "What does HTTP 404 mean?",
+      "expectedAnswer": "Not Found",
+      "aiResponse": "HTTP 404 means Not Found.",
+      "expectedResult": "accurate"
+    },
+    {
+      "id": "TC03",
+      "question": "What does HTTP 500 mean?",
+      "expectedAnswer": "Internal Server Error",
+      "aiResponse": "HTTP 500 means Success.",
+      "expectedResult": "inaccurate"
+    },
+    {
+      "id": "TC04",
+      "question": "What does HTTP 201 mean?",
+      "expectedAnswer": "Created",
+      "aiResponse": "HTTP 201 means Created.",
+      "expectedResult": "accurate"
+    },
+    {
+      "id": "TC05",
+      "question": "What does HTTP 401 mean?",
+      "expectedAnswer": "Unauthorized",
+      "aiResponse": "HTTP 401 means Not Found.",
+      "expectedResult": "inaccurate"
+    }
+  ]
+}

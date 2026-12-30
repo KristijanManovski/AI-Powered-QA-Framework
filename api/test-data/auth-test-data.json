@@ -1,0 +1,22 @@
+
+{
+  "baseUrl": "https://httpbin.org",
+  "basicAuthentication": {
+    "username": "qa-user",
+    "password": "qa-password-123",
+    "invalidPassword": "wrong-password"
+  },
+  "bearerAuthentication": {
+    "demoToken": "day16-demo-token"
+  },
+  "endpoints": {
+    "basicAuth": "/basic-auth/{username}/{password}",
+    "bearer": "/bearer",
+    "forbidden": "/status/403"
+  },
+  "expectedStatusCodes": {
+    "SUCCESS": 200,
+    "UNAUTHORIZED": 401,
+    "FORBIDDEN": 403
+  }
+}

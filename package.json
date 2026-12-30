@@ -1,17 +1,28 @@
-
-
 {
-  "name": "newplaywrightproject",
+  "name": "ai-powered-qa-framework",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {},
-  "keywords": [],
-  "author": "",
+  "private": true,
+  "description": "AI-assisted QA automation and testing framework",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:ui:chromium": "playwright test tests/ui --project=chromium",
+    "test:api": "playwright test tests/api --project=chromium",
+    "test:ai": "playwright test tests/ai --project=chromium",
+    "test:integration": "playwright test tests/integration --project=chromium",
+    "test:cross-browser": "playwright test tests/cross-browser",
+    "report": "playwright show-report"
+  },
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.65.2",
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.11",
+    "promptfoo": "^0.126.0"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.2"
   }
 }

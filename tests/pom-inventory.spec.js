@@ -55,7 +55,7 @@ test.describe('Day 7 - POM Inventory Tests', () => {
     await expect(page).toHaveURL(/inventory-item.html/);
 
     await expect(
-      page.getByTestId('inventory-item-name')
+      page.getByTestId('inventory-item-name').first()
     ).toBeVisible();
   });
 

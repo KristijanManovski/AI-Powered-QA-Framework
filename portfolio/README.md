@@ -4,16 +4,16 @@
 
 The AI-Powered QA Framework is a portfolio project demonstrating software testing practices using manual QA concepts, Playwright automation, API testing, and AI-assisted testing techniques.
 
-The project focuses on organizing reusable test cases, test data, documentation, and automated validation.
+The project focuses on reusable test cases, test data, documentation, automated validation, and structured quality assurance practices.
 
 ## Technologies and Tools
 
 - JavaScript
-- Playwright
 - Node.js
+- Playwright
 - Postman
 - Promptfoo
-- GitHub
+- Git and GitHub
 - GitHub Actions
 - Visual Studio Code
 
@@ -57,53 +57,49 @@ The project focuses on organizing reusable test cases, test data, documentation,
 ## Project Structure
 
 ```text
-ai-testing/
-├── documentation/
-└── test-data/
-
-api/
-├── documentation/
-└── test-data/
-
-portfolio/
-└── README.md
-
-tests/
-reports/
 .github/
-└── workflows/
+ai-evaluation/
+ai-testing/
+api/
+api-tests/
+bug-reports/
+config/
+docs/
+pages/
+portfolio/
+reports/
+test-cases/
+tests/
 ```
 
-The project also includes Postman collections and Promptfoo configuration.
+The repository also includes Postman collections, Promptfoo configuration, reusable test helpers, and supporting documentation.
 
 ## Testing Approach
 
-The framework uses:
+The framework demonstrates:
 
 - Positive and negative test scenarios
 - Data-driven testing
 - Automated assertions
 - API response validation
-- JSON test data
+- JSON-based test data
 - Test documentation
 - Framework structure validation
 
-## Important Project Limitations
+## Project Limitations
 
-Some AI tests use predefined mock responses and deterministic JavaScript logic.
+- Some AI tests use predefined mock responses and deterministic JavaScript logic.
+- These exercises do not perform live AI model integration.
+- UI and API exercises use public demo services.
 
-No live AI model integration is performed in these exercises.
+## Project Highlights
 
-The UI and API exercises use public demo services.
-
-## Project Goals
-
-- Demonstrate practical QA knowledge.
-- Build Playwright automation experience.
-- Develop API testing skills.
-- Explore AI-assisted testing techniques.
-- Practice test documentation and reporting.
-- Demonstrate basic CI/CD integration.
+- Organized Playwright test framework
+- UI, API, and cross-browser test coverage
+- AI-assisted testing and evaluation exercises
+- Reusable test helpers and test data
+- GitHub Actions CI/CD workflow
+- Test reporting and documentation
 
 ## Repository
 

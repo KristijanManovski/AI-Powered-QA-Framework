@@ -1,3 +1,4 @@
+
 # Part 35 - QA Portfolio Development
 
 ## 1. Overview
@@ -63,7 +64,7 @@ The portfolio presents the testing skills, tools, technologies, automation scrip
 - `portfolio/README.md`
 - `ai-testing/test-data/qa-portfolio-data.json`
 - `ai-testing/documentation/qa-portfolio-development.md`
-- `tests/qa-portfolio-development.spec.js`
+- `tests/ai/qa-portfolio-development.spec.js`
 
 ## 6. Validation Scope
 
@@ -83,4 +84,5 @@ The Playwright test suite validates:
 Run the following command:
 
 ```powershell
-npx playwright test tests/qa-portfolio-development.spec.js
+npx playwright test tests/ai/qa-portfolio-development.spec.js --project=chromium
+```
