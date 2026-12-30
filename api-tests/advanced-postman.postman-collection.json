@@ -1,0 +1,207 @@
+
+{
+  "info": {
+    "name": "Day 14 - Advanced Postman Testing",
+    "description": "Advanced API testing with collection variables, dynamic data, JavaScript assertions, chained requests and negative testing.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://jsonplaceholder.typicode.com"
+    },
+    {
+      "key": "postId",
+      "value": "1"
+    },
+    {
+      "key": "dynamicTitle",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "TC01 - GET Post and Save ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/posts/1"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200', function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "const responseData = pm.response.json();",
+              "",
+              "pm.test('Response contains a post ID', function () {",
+              "    pm.expect(responseData).to.have.property('id');",
+              "});",
+              "",
+              "pm.test('Post ID is a number', function () {",
+              "    pm.expect(responseData.id).to.be.a('number');",
+              "});",
+              "",
+              "pm.collectionVariables.set('postId', responseData.id);",
+              "console.log('Saved postId:', responseData.id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "TC02 - GET Comments Using Saved Post ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/posts/{{postId}}/comments"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200', function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "const comments = pm.response.json();",
+              "",
+              "pm.test('Response is an array', function () {",
+              "    pm.expect(comments).to.be.an('array');",
+              "});",
+              "",
+              "pm.test('Comments belong to the saved post', function () {",
+              "    pm.expect(comments.length).to.be.above(0);",
+              "    comments.forEach(function (comment) {",
+              "        pm.expect(comment.postId).to.eql(Number(pm.collectionVariables.get('postId')));",
+              "    });",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "TC03 - POST Create Dynamic Post",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const uniqueTitle = 'Day 14 Postman Test ' + Date.now();",
+              "pm.collectionVariables.set('dynamicTitle', uniqueTitle);",
+              "console.log('Generated title:', uniqueTitle);"
+            ]
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 201 Created', function () {",
+              "    pm.response.to.have.status(201);",
+              "});",
+              "",
+              "const responseData = pm.response.json();",
+              "",
+              "pm.test('Created post has an ID', function () {",
+              "    pm.expect(responseData.id).to.exist;",
+              "});",
+              "",
+              "pm.test('Created title matches generated title', function () {",
+              "    pm.expect(responseData.title).to.eql(pm.collectionVariables.get('dynamicTitle'));",
+              "});",
+              "",
+              "pm.test('User ID is correct', function () {",
+              "    pm.expect(responseData.userId).to.eql(1);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"{{dynamicTitle}}\",\n  \"body\": \"Created using an advanced Postman test\",\n  \"userId\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "{{baseUrl}}/posts"
+      }
+    },
+    {
+      "name": "TC04 - Negative Test Non-Existing Post",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/posts/999999"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 404 Not Found', function () {",
+              "    pm.response.to.have.status(404);",
+              "});",
+              "",
+              "pm.test('Response body is an empty object', function () {",
+              "    pm.expect(pm.response.json()).to.be.an('object').that.is.empty;",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "TC05 - GET Posts Filtered by User ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/posts?userId=1"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200', function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "const posts = pm.response.json();",
+              "",
+              "pm.test('All returned posts belong to user 1', function () {",
+              "    pm.expect(posts).to.be.an('array').that.is.not.empty;",
+              "    posts.forEach(function (post) {",
+              "        pm.expect(post.userId).to.eql(1);",
+              "    });",
+              "});"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,10 @@
-async function loginAsStandardUser(page) {
-  await page.goto('/');
+const { LoginPage } = require('../../pages/LoginPage');
 
-  await page.getByPlaceholder('Username').fill('standard_user');
-  await page.getByPlaceholder('Password').fill('secret_sauce');
-  await page.getByRole('button', { name: 'Login' }).click();
+async function loginAsStandardUser(page) {
+  const loginPage = new LoginPage(page);
+
+  await loginPage.navigate();
+  await loginPage.login('standard_user', 'secret_sauce');
 
   await page.waitForURL(/inventory.html/);
 }
@@ -11,9 +12,9 @@ async function loginAsStandardUser(page) {
 async function logout(page) {
   await page.getByRole('button', { name: 'Open Menu' }).click();
 
-  await page.getByRole('button', { name: 'Logout' }).click();
+  await page.locator('#logout_sidebar_link').click();
 
-  await page.waitForURL('/');
+  await page.waitForURL(/saucedemo\.com\/?$/);
 }
 
 module.exports = {
