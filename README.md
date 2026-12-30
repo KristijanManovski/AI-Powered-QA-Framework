@@ -106,6 +106,7 @@ Some AI evaluation exercises use predefined mock responses and deterministic Jav
 ├── test-cases/
 ├── tests/
 │   ├── ai/
+│   ├── ai-assisted/
 │   ├── api/
 │   ├── cross-browser/
 │   ├── debugging/
