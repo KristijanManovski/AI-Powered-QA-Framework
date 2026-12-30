@@ -51,6 +51,7 @@ ShopSmart is an educational fictional e-commerce scenario, not a deployed applic
 ## Testing Scope
 
 ### UI Testing
+
 - Functional testing
 - Login and authentication validation
 - Positive and negative scenarios
@@ -60,6 +61,7 @@ ShopSmart is an educational fictional e-commerce scenario, not a deployed applic
 - Cross-browser testing
 
 ### API Testing
+
 - GET, POST, PUT, PATCH, and DELETE
 - HTTP status code validation
 - Request and response validation
@@ -68,6 +70,7 @@ ShopSmart is an educational fictional e-commerce scenario, not a deployed applic
 - Reusable API client components
 
 ### AI-Assisted Testing and Evaluation
+
 - LLM testing fundamentals
 - Response accuracy and relevance
 - Hallucination detection
@@ -89,6 +92,10 @@ Some AI evaluation exercises use predefined mock responses and deterministic Jav
 ├── ai-evaluation/
 ├── ai-testing/
 ├── api/
+│   ├── clients/
+│   ├── documentation/
+│   ├── playwright-api/
+│   └── test-data/
 ├── api-tests/
 ├── bug-reports/
 ├── config/

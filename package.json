@@ -21,5 +21,8 @@
     "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11",
     "promptfoo": "^0.126.0"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.2"
   }
 }
