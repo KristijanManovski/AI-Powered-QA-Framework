@@ -15,7 +15,7 @@
     "test:cross-browser": "playwright test tests/cross-browser",
     "report": "playwright show-report"
   },
-  "license": "ISC",
+  "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.65.2",
